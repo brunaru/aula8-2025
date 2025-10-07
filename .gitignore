@@ -1,0 +1,4 @@
+/.env
+/miniotest.js
+/package-lock.json
+/pkm.js
