@@ -3,7 +3,7 @@ import dotenv from "dotenv"
 
 //dotenv.config()
 //const MONGODB_URI = process.env['MONGODB_URI']
-await mongoose.connect("mongodb+srv://brunaru_db_user:anx123456@aulasbd.g6mpzey.mongodb.net/?retryWrites=true&w=majority&appName=aulasbd")
+await mongoose.connect("")
 
 const ClientSchema = new mongoose.Schema({
   name: { type: String, required: true },
